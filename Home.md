@@ -13,7 +13,7 @@ The project focuses on improving the accuracy, reliability, and efficiency of au
 1. Extract structured information from PDF documents and images using AI.
 2. Validate extracted information for accuracy and completeness.
 3. Support multiple document types through configurable extraction schemas.
-4. Compare related documents to identify inconsistencies and missing information.
+4. Flag missing, invalid, or uncertain fields for human review.
 5. Develop a modular architecture that supports additional document-processing functionality.
 6. Evaluate extraction accuracy, validation performance, and system reliability.
 
@@ -33,27 +33,19 @@ The extraction and validation components provide the foundation for supporting a
 
 ## Current Development Focus
 
-The next development phase focuses on extending the system to process work orders and invoices.
+The next development phase focuses on evaluating extraction and validation on labeled synthetic intake forms.
 
-The planned functionality includes:
-
-- Extracting materials, labor, quantities, and pricing information.
-- Identifying related documents using shared identifiers.
-- Comparing extracted records for inconsistencies.
-- Detecting potentially missing or incorrect invoice entries.
-- Generating validation findings for manual review.
+- Compare live extraction output with expected field values.
+- Check when validation flags missing, invalid, or uncertain fields.
+- Document observed errors and the limits of the evaluation.
 
 ## Future Development
 
 Potential future improvements include:
 
-- Duplicate document detection.
-- Incomplete document detection.
-- Automated document reconciliation.
 - Additional document formats and extraction schemas.
 - Expanded validation rules.
 - Improved document-processing performance.
-- Integration with external software systems.
 
 ## Project Documentation
 
@@ -69,6 +61,6 @@ Potential future improvements include:
 
 **Completed:** Initial extraction and validation prototype, synthetic test data, and validation unit tests.
 
-**In Progress:** Project documentation and preparation for additional document types.
+**In Progress:** Project documentation and planning for extraction and validation evaluation.
 
-**Next Milestone:** Extend the extraction pipeline to support work orders and invoices.
+**Next Milestone:** Evaluate the intake-form extraction pipeline on labeled synthetic samples.
